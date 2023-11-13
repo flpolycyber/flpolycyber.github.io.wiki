@@ -18,8 +18,8 @@ We cover a broad range of topics because Cybersecurity covers a broad range of t
 </pre>
   <a href="https://discord.gg/hf5YBNx" target="_blank">Click this link to join our Discord!</a>
   <br>
-  <a href="https://floridapoly.presence.io/organization/cybersecurity-club" target="_blank">Click this link to join on Presence
+  <a href="https://floridapoly.presence.io/organization/cybersecurity-club" target="_blank" rel="noopener noreferrer">Click this link to join on Presence
 <br>
-  <a href="https://www.instagram.com/flpoly_cybersecurityclub/#" target="_blank">Click this link to follow our Instagram!</a>
+  <a href="https://www.instagram.com/flpoly_cybersecurityclub/#" target="_blank" rel="noopener noreferrer">Click this link to follow our Instagram!</a>
   <hr>
 </div>
