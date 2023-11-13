@@ -16,10 +16,9 @@ We cover a broad range of topics because Cybersecurity covers a broad range of t
 <a href=#>CCDC Meeting<a> - Wednesday - IST-1026 - 7:00 PM to 8:00 PM
 <a href=#>CTF Meeting</a> - Thursday - IST-1028 - 7:00 PM to 8:00 PM
 </pre>
-  <a href="https://discord.gg/hf5YBNx" target="_blank">Click this link to join our Discord!</a>
-  <br>
-  <a href="https://floridapoly.presence.io/organization/cybersecurity-club" target="_blank" rel="noopener noreferrer">Click this link to join on Presence
-<br>
-  <a href="https://www.instagram.com/flpoly_cybersecurityclub/#" target="_blank" rel="noopener noreferrer">Click this link to follow our Instagram!</a>
-  <hr>
+
+[Click this link to join our Discord!](https://discord.gg/hf5YBNx)<br>
+[Click this link to join our Presence!](https://floridapoly.presence.io/organization/cybersecurity-club)<br>
+[Click this link to follow our Instagram!](https://www.instagram.com/flpoly_cybersecurityclub/#)
+
 </div>
