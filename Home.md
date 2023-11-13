@@ -4,7 +4,7 @@
 <head>
   <meta description="Main Page">
 
-  <title>Florida Poly Cybersecurity Club</title>
+  <meta title="Florida Poly Cybersecurity Club">
 </head>
 
 <body style="text-align: center">
