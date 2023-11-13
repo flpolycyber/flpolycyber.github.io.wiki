@@ -11,7 +11,7 @@
   <h1 class="title">Welcome to the Florida Poly Cybersecurity Club's Website!</h1>
 
   <h2>Information</h2>
-  <p>Cybersecurity Club is a collective of Florida Poly students who want to learn both offensive and defensive Cybersecurity. 
+  <p>Florida Poly Cybersecurity Club is a collective of Florida Poly students who want to learn both offensive and defensive Cybersecurity. 
 We cover a broad range of topics because Cybersecurity covers a broad range of topics! No experience required.</p>
   <hr>
 
