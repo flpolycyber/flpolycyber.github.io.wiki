@@ -1,16 +1,14 @@
-<head>
-  <meta description="Main Page">
+<meta description="Main Page">
+<meta title="Florida Poly Cybersecurity Club">
 
-  <meta title="Florida Poly Cybersecurity Club">
-</head>
+<div align="center">
 
-<body style="text-align: center">
-  <h1 class="title">Welcome to the Florida Poly Cybersecurity Club's Website!</h1>
+# Welcome to the Florida Poly Cybersecurity Club's Website
 
-  <h2>Information</h2>
-  <p>Florida Poly Cybersecurity Club is a collection of Florida Poly students who want to learn both offensive and defensive Cybersecurity. 
-We cover a broad range of topics because Cybersecurity covers a broad range of topics! No experience required.</p>
-  <hr>
+## Information
+
+  Florida Poly Cybersecurity Club is a collection of Florida Poly students who want to learn both offensive and defensive Cybersecurity. 
+We cover a broad range of topics because Cybersecurity covers a broad range of topics! No experience required.
 
   <h2>Meeting Information</h2>
   <pre>
@@ -22,7 +20,4 @@ We cover a broad range of topics because Cybersecurity covers a broad range of t
   <br>
   <a href="https://www.instagram.com/flpoly_cybersecurityclub/#">Click this link to follow our Instagram!</a>
   <hr>
-
-</body>
-
-</html>
+</div>
