@@ -22,6 +22,10 @@ We cover a broad range of topics because Cybersecurity covers a broad range of t
  ## Where to find us
 [Click this link to join our Discord!](https://discord.gg/hf5YBNx)<br>
 [Click this link to join our Presence!](https://floridapoly.presence.io/organization/cybersecurity-club)<br>
-[Click this link to follow our Instagram!](https://www.instagram.com/flpoly_cybersecurityclub/#)
+[Click this link to follow our Instagram!](https://www.instagram.com/flpoly_cybersecurityclub/#) 
+<br>
+<h2></h2>
 
+## Internal Meeting Notes
+[Meeting 2](https://github.com/phoenixsecurityflpoly/phoenixsecurityflpoly.github.io/blob/main/Meeting%202)<br>
 </div>
