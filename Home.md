@@ -28,9 +28,9 @@ We cover a broad range of topics because Cybersecurity covers a broad range of t
 
 ## Internal Meeting Notes
 [Meeting 2 - Fall23](https://github.com/phoenixsecurityflpoly/phoenixsecurityflpoly.github.io/blob/internal/Meeting%202%20-%20Fall23)<br>
-<a href= https://github.com/phoenixsecurityflpoly/phoenixsecurityflpoly.github.io/blob/internal/Meeting%203%20-%20Fall23>Meeting 3 -Fall23 </a>
-<a href = https://github.com/phoenixsecurityflpoly/phoenixsecurityflpoly.github.io/blob/internal/Meeting%204%20-%20Fall23>Meeting 4 - Fall23 </a>
-<a href = https://github.com/phoenixsecurityflpoly/phoenixsecurityflpoly.github.io/blob/internal/Meeting%205%20-%20Fall23>Meeting 5 - Fall23 </a>
-<a href = https://github.com/phoenixsecurityflpoly/phoenixsecurityflpoly.github.io/blob/internal/Meeting%206%20-%20Fall23>Meeting 6 - Fall23 </a>
-<a href = https://github.com/phoenixsecurityflpoly/phoenixsecurityflpoly.github.io/blob/internal/Meeting%20%720-%20Fall23>Meeting 7 - Fall23 </a>
+<a href= https://github.com/phoenixsecurityflpoly/phoenixsecurityflpoly.github.io/blob/internal/Meeting%203%20-%20Fall23>Meeting 3 -Fall23 </a> <br>
+<a href = https://github.com/phoenixsecurityflpoly/phoenixsecurityflpoly.github.io/blob/internal/Meeting%204%20-%20Fall23>Meeting 4 - Fall23 </a> <br>
+<a href = https://github.com/phoenixsecurityflpoly/phoenixsecurityflpoly.github.io/blob/internal/Meeting%205%20-%20Fall23>Meeting 5 - Fall23 </a> <br>
+<a href = https://github.com/phoenixsecurityflpoly/phoenixsecurityflpoly.github.io/blob/internal/Meeting%206%20-%20Fall23>Meeting 6 - Fall23 </a> <br>
+<a href = https://github.com/phoenixsecurityflpoly/phoenixsecurityflpoly.github.io/blob/internal/Meeting%20%720-%20Fall23>Meeting 7 - Fall23 </a> <br>
 </div>
