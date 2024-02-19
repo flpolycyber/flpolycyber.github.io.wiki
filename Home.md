@@ -26,7 +26,11 @@ We cover a broad range of topics because Cybersecurity covers a broad range of t
 <br>
 <h2></h2>
 
-
+<details>
+<summary> Blue Team</summary>
+  <br>
+<a href="https://github.com/Afetter618/Cybersecurity-Club> Blue Team Notes </a> <br>
+</details>
 <details>
  <summary>Internal Meeting Notes</summary>
  <br>
