@@ -26,7 +26,7 @@ We cover a broad range of topics because Cybersecurity covers a broad range of t
 <br>
 <h2></h2>
 
-
+<details>
  <summary>Internal Meeting Notes</summary>
  <br>
 <a href="https://github.com/phoenixsecurityflpoly/phoenixsecurityflpoly.github.io/blob/main/Meeting%202"> Meeting 2 - Fall23 </a> <br>
